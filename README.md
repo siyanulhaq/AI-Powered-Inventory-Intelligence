@@ -4,6 +4,11 @@
 
 ## 📌 Project Overview
 
+## 🖥️ Dashboard Preview
+
+![Inventory Intelligence Dashboard](screenshots/dashboard.png)
+
+
 An end-to-end Machine Learning project that predicts product demand and helps identify inventory risks across multiple retail stores.
 
 The project combines demand forecasting, inventory analysis, stockout risk identification, and reorder recommendations in an interactive Streamlit dashboard.
